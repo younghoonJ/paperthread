@@ -1,6 +1,6 @@
 """Tests for section detection."""
 
-from research_butler.parsing.section_detector import detect_sections
+from paperthread.parsing.section_detector import detect_sections
 
 
 class TestDetectSections:

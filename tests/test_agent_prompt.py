@@ -1,7 +1,7 @@
 """Tests for agent prompt contract alignment."""
 
-from research_butler.agents.base import BaseAgent
-from research_butler.config import LLMConfig
+from paperthread.agents.base import BaseAgent
+from paperthread.config import LLMConfig
 
 
 def _make_config() -> LLMConfig:

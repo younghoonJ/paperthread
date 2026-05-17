@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from research_butler.config import load_settings
+from paperthread.config import load_settings
 
 
 class TestLoadSettings:

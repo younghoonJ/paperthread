@@ -1,7 +1,7 @@
 """Tests for claim extraction and evidence grounding."""
 
-from research_butler.models import Chunk, Section
-from research_butler.reading.claim_extractor import (
+from paperthread.models import Chunk, Section
+from paperthread.reading.claim_extractor import (
     extract_claims,
     format_claims_for_prompt,
 )

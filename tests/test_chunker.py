@@ -2,9 +2,9 @@
 
 import pytest
 
-from research_butler.config import ChunkingConfig
-from research_butler.models import Section
-from research_butler.parsing.chunker import chunk_sections, count_tokens
+from paperthread.config import ChunkingConfig
+from paperthread.models import Section
+from paperthread.parsing.chunker import chunk_sections, count_tokens
 
 
 @pytest.fixture

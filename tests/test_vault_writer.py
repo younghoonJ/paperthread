@@ -3,8 +3,8 @@
 from datetime import datetime
 from pathlib import Path
 
-from research_butler.models import Document
-from research_butler.templates.vault_writer import (
+from paperthread.models import Document
+from paperthread.templates.vault_writer import (
     slugify,
     write_paper_vault,
 )

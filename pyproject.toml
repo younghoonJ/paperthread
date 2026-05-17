@@ -3,9 +3,9 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "research-butler"
-version = "0.1.0"
-description = "Personal research assistant for deep paper reading and understanding"
+name = "paperthread"
+version = "0.2.0"
+description = "Local, evidence-grounded paper reading assistant"
 requires-python = ">=3.11"
 dependencies = [
     "typer>=0.12.0",
@@ -25,10 +25,10 @@ dev = [
 ]
 
 [project.scripts]
-research-butler = "research_butler.app.cli:app"
+paperthread = "paperthread.app.cli:app"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/research_butler"]
+packages = ["src/paperthread"]
 
 [tool.ruff]
 target-version = "py311"

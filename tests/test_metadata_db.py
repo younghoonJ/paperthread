@@ -5,8 +5,8 @@ from pathlib import Path
 
 import pytest
 
-from research_butler.models import Chunk, Document, Section
-from research_butler.storage.metadata_db import MetadataDB
+from paperthread.models import Chunk, Document, Section
+from paperthread.storage.metadata_db import MetadataDB
 
 
 @pytest.fixture
