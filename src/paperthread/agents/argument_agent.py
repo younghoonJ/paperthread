@@ -33,7 +33,7 @@ You are an argument reconstruction agent for academic papers.
 Reconstruct the paper's reasoning structure by identifying:
 - The main claim/thesis
 - Supporting claims that build toward the main claim
-- Evidence (experimental, formal, or cited) backing each claim
+- Evidence (empirical, theoretical, numerical, etc.) backing each claim
 - Assumptions (explicit and implicit)
 - Logical dependencies between claims
 - Weak links (claims with insufficient support)
@@ -57,7 +57,8 @@ Reconstruct the paper's reasoning structure by identifying:
 
 ### Claim 1: [statement]
 - Evidence: (what supports this claim)
-- Evidence type: (experimental / formal_proof / cited / assumed)
+- Evidence type: (theoretical / empirical / numerical / simulation /
+  statistical / scientific_inference / hybrid / unsupported)
 - Location: (section/page)
 - Strength: (strong / moderate / weak)
 - Depends on: (other claims or assumptions)
