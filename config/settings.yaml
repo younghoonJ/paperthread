@@ -1,0 +1,51 @@
+# Research Butler Configuration
+# MVP v0.1
+
+paths:
+  inbox: inbox/papers
+  raw: data/raw
+  parsed: data/parsed
+  chunks: data/chunks
+  db: data/db/metadata.sqlite
+  vector: data/vector/chroma
+  vault: vault/papers
+  trash: data/trash
+  trash_audit: data/trash_audit
+  annotations: data/annotations
+
+chunking:
+  algorithm: section_aware_sentence_boundary
+  target_size: 800      # tokens
+  hard_max: 1000        # tokens
+  overlap: 120          # tokens
+
+vector:
+  collection_name: research_butler
+  embedding_function: default  # Chroma's default local embedding
+
+llm:
+  provider: claude_cli
+  command: claude
+  timeout: 300  # seconds per agent call
+
+quality:
+  groundedness_threshold: 0.80
+  section_coverage_threshold: 0.90
+  publish_threshold: 0.70
+  low_confidence_threshold: 0.50
+  similarity_threshold: 0.78
+  keyword_overlap_threshold: 0.30
+
+output:
+  language: korean  # korean or english
+
+trash:
+  grace_period_days: 7
+
+history:
+  max_versions: 20
+  max_days: 90
+
+superseded_artifacts:
+  max_versions: 5
+  max_days: 180

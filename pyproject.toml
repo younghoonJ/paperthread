@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "research-butler"
+version = "0.1.0"
+description = "Personal research assistant for deep paper reading and understanding"
+requires-python = ">=3.11"
+dependencies = [
+    "typer>=0.12.0",
+    "rich>=13.0.0",
+    "pymupdf>=1.24.0",
+    "chromadb>=0.5.0",
+    "jinja2>=3.1.0",
+    "pyyaml>=6.0",
+    "tiktoken>=0.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+    "ruff>=0.5.0",
+]
+
+[project.scripts]
+research-butler = "research_butler.app.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/research_butler"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
